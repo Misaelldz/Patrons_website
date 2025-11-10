@@ -1,30 +1,31 @@
 ---
 import "../styles/global.css"
 import "../styles/navbar.css"
+import Popup from "./popup.astro"
 ---
+
+
 <nav class="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">
+            <a href="https://britishschool.edu.co" class="logo" target="_blank">
                 <img src="Logo_colegio.png" alt="Logo">
-            </a>
-            
+            </a>      
             <ul class="nav-menu" id="nav-menu">
                 <li class="nav-item">
-                    <a href="#" class="nav-link active">
-                        <i class="fas fa-home"></i>
-                        Home
-                    </a>
+                <button onclick="document.getElementById('popup').classList.add('active')">
+                    <i class="fa-solid fa-magnifying-glass"></i> About
+                </button>
                 </li>
+                
+                <Popup title="Important Information">
+                    <p>
+                        This project is about building a small, functional website to manage a list of patrons, allowing you to easily view, update, and delete their personal information. 
+                    </p>
+                </Popup>
+
                 <li class="nav-item">
                     <a href="#" class="nav-link">
-                        <i class="fas fa-user"></i>
-                        Sign-in
-                    </a>
-                </li>
-                <li class="nav-item">
-                    <a href="#" class="nav-link">
-                        <i class="fas fa-user-plus"></i>
-                        Register
+                        <i class="fa-solid fa-user-plus"></i>Register
                     </a>
                 </li>
             </ul>

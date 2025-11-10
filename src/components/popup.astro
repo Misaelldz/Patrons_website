@@ -1,0 +1,36 @@
+---
+export interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+
+import "../styles/popup.css"
+---
+
+<div id="popup" class="popup">
+  <div class="popup__overlay" data-close></div>
+  <div class="popup__content">
+    <slot />
+    <button class="popup__close" data-close>×</button>
+  </div>
+</div>
+
+<script>
+// Auto-initialize popup behavior
+const popup = document.getElementById('popup');
+const closeButtons = popup.querySelectorAll('[data-close]');
+
+closeButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    popup.classList.remove('active');
+  });
+});
+
+// Close on Escape key
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    popup.classList.remove('active');
+  }
+});
+</script>

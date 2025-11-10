@@ -2,9 +2,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root{
-    --primary-color: #1a2141;
-    --secondary-color: #deb865;
-    --terciary-color: #e30613;
+    --blue: #1a2141;
+    --golden: #deb865;
+    --red: #e30613;
     --nav-text: #fff;
     --hover-color: rgba(255, 255, 255, 0.1); 
 }
